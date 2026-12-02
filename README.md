@@ -16,6 +16,8 @@ Every fact here comes from the maker's own website or store listing (or saved co
 - [Open source](#open-source)
 - [More](#more)
 
+See also: [What each app checks](habits-checked.md)
+
 ## Webcam
 
 - [AlignKit](https://www.alignkit.app/) - Uses your camera or AirPods, and alerts you with a sound, a screen blur or another style. Mac (macOS 13 or later). Subscription.
