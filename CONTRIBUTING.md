@@ -19,7 +19,7 @@ Thanks for helping keep this list right. Open a pull request to add an app or fi
 ## Rules
 
 1. Facts come only from the maker's own website or store listing. Reviews, forums and other lists don't count.
-2. No ranking and no "best". Plain facts only.
+2. No ranking and no "best". Plain facts only. The one exception is [habits-checked.md](habits-checked.md), which is sorted by how many checks each maker names. When you add an app, add its row there too, with its count by the rule on that page.
 3. No health or medical claims.
 4. An app that is no longer made stays on the list, marked "No longer made".
 
