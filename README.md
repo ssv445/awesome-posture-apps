@@ -2,7 +2,7 @@
 
 > Apps that nudge you to sit better while you work at a computer, grouped by how each one notices your posture.
 
-Every fact here comes from the maker's own website or store listing (or saved copies of it), checked between 21 October and 12 November 2026. Prices and features change, so check the maker's page before you buy.
+Every fact here comes from the maker's own website or store listing (or saved copies of it), checked between 21 October and 25 December 2026. Prices and features change, so check the maker's page before you buy.
 
 **Disclosure:** I'm [Shyam Verma](https://shyamverma.com), and I make [Poxture App](https://poxture.com/), one of the apps on this list. Every app gets the same kind of line, in alphabetical order, with no ranking, and every fact comes from the maker's own website or store page. Anyone can add an app or fix a fact, including makers adding their own: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -26,14 +26,23 @@ See also: [What each app checks](habits-checked.md)
 - [BetterPose](https://betterpose.co/) - Uses your webcam and shows an on-screen notification and a live 0 to 100 score. Mac, Windows. Subscription.
 - [BetterPosture](https://betterposture.app) - Checks with your webcam every five minutes by default, and shows one small overlay when your head drifts forward. Apple Silicon Mac (macOS 13 or later). Free; Pro, which adds a progress dashboard, is paid once.
 - BLiiNK - Uses your webcam to check your posture and count your blinks, and shows a notification that goes away once you fix it. Windows 10 or 11, Macs with M1 or M2 chips. Subscription. Its website did not load on 8 November 2026; these facts are from saved copies of its pages from August 2025.
+- [DeskAware](https://deskaware.app) - Uses your Mac's built-in camera or an external one, and shows a small on-screen reminder that goes away once you blink or sit back. Mac (macOS 14 or later). Free; Pro, which adds the slouch and head-tilt reminders, is paid once.
+- [DeskSquat](https://desksquat.app) - Uses your webcam to count squats and check your posture, and shows its reminders in a small island at the notch. Apple Silicon Mac (macOS 13 or later) from its website, macOS 12 or later on the App Store; Windows in beta. Paid once, after a 7-day trial from its website.
 - [Dorso](https://dorso.app/) - Uses your Mac's camera or AirPods, and blurs, tints or borders your screen until you sit up. Mac (macOS 13 or later). $4.99 once on the Mac App Store; free only if you build it yourself from GitHub. Open source ([GitHub](https://github.com/tldev/dorso)).
+- [Lyolya](https://apps.apple.com/us/app/lyolya/id6746149379) - Uses your Mac's camera and alerts you when your posture slips, with a break timer that pauses when you step away. Mac (macOS 15.2 or later). Free.
+- [MyPostureAtDesk](https://kanga.fr/apps/mypostureatdesk/) - Uses your Mac's camera, and flashes the screen border, plays a soft beep, or both. Mac (macOS 14 or later from its website, 13.5 or later on the App Store). Paid once.
+- [Necker](https://apps.apple.com/us/app/necker/id6762262970) - Uses your Mac's built-in camera and shows live feedback, with optional reminders for breaks and posture. Mac (macOS 15 or later). Paid once.
 - [Nekoze](https://nekoze.app) - Uses your camera and tells you when you are hunched over. Mac (macOS 12 or later). Free.
 - [Plumb](https://plumbcoach.com/) - Uses your Mac's camera, waits to see whether a slouch lasts, then shows a soft glow at the screen edge, with or without sound. Macs with Apple silicon. Lifetime paid once, or a subscription.
+- [Poisely](https://poisely.app/) - Uses your Mac's camera and sends a posture alert when you start to slouch. Mac (macOS 15.1 or later). Paid once.
 - [Posture Monitor](https://apps.apple.com/app/id6751619063) - Uses your Mac's built-in camera or a USB camera, and sends a notification with a menu-bar indicator. Mac. Free; Pro is a $5.99 in-app purchase.
 - [Posture Reminder AI](https://posturereminderapp.com) - Uses your Mac's camera, an external camera or your iPhone, and sends a macOS notification. Mac (macOS 26 or later). Subscription.
 - [PostureKind](https://posturekind.com) - Uses your webcam, or timed reminders with the camera off, and shows an on-screen cue with an optional quiet sound. Web, Chrome, Mac; you sign in. Subscription, after a 7-day trial.
+- [PostureLens AI](https://apps.apple.com/us/app/posturelens-ai/id6801310198) - Uses your Mac's built-in webcam and shows a live posture score with colours. Mac (macOS 26.5 or later). Free.
 - [Posturion](https://posturion.app) - Uses your built-in or external webcam, and plays one of 15 sounds or sends a desktop notification. Mac (macOS 14 or later). One free hour for new users, then a subscription.
 - [Poxture App](https://poxture.com/) - Checks 8 desk habits, not only slouching, through your Mac's camera or an external webcam, and reminds you with a soft glow at the top of the screen and a card on how to fix each one. Apple Silicon Mac (macOS 15 or later). Free 1 hour a day; pay once to keep it on all day.
+- [Restful](https://apps.apple.com/us/app/eye-break-timer-restful/id6827691567) - An eye-break timer that can also use your Mac's camera or AirPods, and nudges you when you lean toward the screen. Mac (macOS 15 or later). Free; the posture checks are in Pro, a subscription or a lifetime purchase.
+- [Sem Camarão](https://semcamarao.netlify.app) - In Portuguese. Uses your Mac's webcam and sends a notification when your posture slips. Mac (macOS 13 or later). Free 60 minutes a day; Pro is a subscription or a lifetime purchase.
 - [SitApp](https://sitapp.app) - Uses your webcam and on-device AI; when you slouch, a droid pokes its head into the corner of your screen. Mac (macOS 12 or later), Windows 10 or later, Linux. Free 30 minutes a day (its site, 23 November 2026); Pro is a subscription, Lifetime is paid once.
 - [SitWit](https://sitwit.app) - Uses your webcam and sends a notification, with a colour in the menu bar. Mac. Free; Premium is a subscription.
 - [Slouch Sniper](https://slouchsniper.com) - Uses your webcam and on-device AI, and dims your screen until you sit up. Windows, Apple Silicon Mac. Paid once.
@@ -41,6 +50,8 @@ See also: [What each app checks](habits-checked.md)
 - [Straighty](https://apps.apple.com/us/app/straighty/id6736836584) - Uses your Mac's built-in camera, and reminds you with a soft voice, a chime or a notification. Mac (macOS 15 or later). Free.
 - [SuperShrimp](https://supershrimp.io/) - Uses your webcam and shows a popup where you see yourself, with feedback on how to correct, plus XP, levels and a leaderboard. Mac, Windows, Linux. Paid once.
 - [TryWorkWell](https://tryworkwell.com) - Uses your webcam, or AirPods on a Mac, and sends one system notification per slouch, plus eye, water and focus timers. Mac (macOS 12 or later), Windows 10 or 11. Subscription, or Lifetime paid once.
+- [Upright - protect your posture](https://apps.apple.com/us/app/upright-protect-your-posture/id6760215126) - Uses your Mac's camera and alerts you when you get too close to the screen. A different product from the Upright GO wearable. Mac (macOS 14 or later). Paid once.
+- [Zone](https://zoneatwork.com/) - Uses your webcam to compare your face height with a height you set, and shows a gentle colour at the edges of your screen. Apple Silicon Mac (macOS 14 or later), Windows 11, both in beta. Free. Open source ([GitHub](https://github.com/poltergeist25/zone)).
 
 ## AirPods or headphones
 
@@ -73,6 +84,7 @@ These work from a clock, not from your posture.
 
 - [Dorso](https://github.com/tldev/dorso) - Webcam or AirPods posture app for Mac.
 - [Stretchly](https://github.com/hovancik/stretchly) - Break timer for Mac, Windows and Linux.
+- [Zone](https://github.com/poltergeist25/zone) - Webcam posture reminder for Mac and Windows.
 
 ## More
 
