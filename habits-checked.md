@@ -37,6 +37,7 @@ This page lists what each app on [the list](README.md) says it checks or notices
 | [Slouch Sniper](https://slouchsniper.com) | Camera | 1 | "only when you slouch" | [Maker's site](https://slouchsniper.com), 23 Nov 2026 |
 | [SuperShrimp](https://supershrimp.io/) | Camera | 1 | "when you're slouching or sitting incorrectly" | [Maker's site](https://supershrimp.io/), 2 Nov 2026 |
 | [Upright GO](https://www.uprightpose.com) | A sensor you wear | 1 | "gently buzzes when you slouch" | [Maker's site](https://get.uprightpose.com/products/upright-go2), 21 Nov 2026 |
+| [HOIIT](https://hoiit.com/en/) | None: a timer | 0 (a timer) | Stretch reminders "every 15 to 60 minutes" with four guided stretches; no posture check named | [Maker's site](https://hoiit.com/en/), 21 Dec 2026 |
 | [LookAway](https://lookaway.com/) | None: a timer | 0 (a timer) | Eye breaks, "blink reminders" and "posture reminders", at a frequency you set | [Maker's site](https://lookaway.com/docs/setting-up), 8 Nov 2026 |
 | [Stretchly](https://github.com/hovancik/stretchly) | None: a timer | 0 (a timer) | Breaks on a schedule; no posture check named | [Maker's page](https://github.com/hovancik/stretchly), 21 Nov 2026 |
 | [Time Out](https://www.dejal.com/timeout/) | None: a timer | 0 (a timer) | Breaks "to step away from your Mac, stretch, rest your eyes, or simply take a breath"; no posture check named | [Maker's site](https://www.dejal.com/timeout/), 8 Nov 2026 |

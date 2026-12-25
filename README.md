@@ -57,6 +57,7 @@ See also: [What each app checks](habits-checked.md)
 
 These work from a clock, not from your posture.
 
+- [HOIIT](https://hoiit.com/en/) - Reminds you to stretch on a timer you set, from every 15 to 60 minutes, with a bunny in the menu bar that takes over your screen to lead four short stretches. Mac (macOS 10.15 or later). Free.
 - [LookAway](https://lookaway.com/) - Reminds you to take breaks on a timer, with posture and blink reminders you can turn on. Mac (macOS 13 or later). Paid once after a 7-day trial, or a subscription or lifetime purchase on the Mac App Store.
 - [Stretchly](https://github.com/hovancik/stretchly) - Reminds you to take breaks: by default a 20-second mini break every 10 minutes and a 5-minute break every 30 minutes. Mac (macOS 13 or later), Windows, Linux. Free. Open source.
 - [Time Out](https://www.dejal.com/timeout/) - Shows a break screen with a scene you pick, on a schedule you set. Mac (macOS 26 or later; an older version runs on macOS 10.15 or later). Free, with paid extras.
