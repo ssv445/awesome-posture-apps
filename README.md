@@ -61,6 +61,7 @@ These work from a clock, not from your posture.
 - [LookAway](https://lookaway.com/) - Reminds you to take breaks on a timer, with posture and blink reminders you can turn on. Mac (macOS 13 or later). Paid once after a 7-day trial, or a subscription or lifetime purchase on the Mac App Store.
 - [Stretchly](https://github.com/hovancik/stretchly) - Reminds you to take breaks: by default a 20-second mini break every 10 minutes and a 5-minute break every 30 minutes. Mac (macOS 13 or later), Windows, Linux. Free. Open source.
 - [Time Out](https://www.dejal.com/timeout/) - Shows a break screen with a scene you pick, on a schedule you set. Mac (macOS 26 or later; an older version runs on macOS 10.15 or later). Free, with paid extras.
+- [UpWise Microbreak Timer](https://upwiseposture.com/tools/microbreak-timer.html) - Reminds you to take a 60-second to 2-minute movement break every 20, 30 or 40 minutes with an optional chime, desktop notification and a rotating desk reset drill. Web (runs in a browser tab, no account). Free.
 
 ## Browser-based
 

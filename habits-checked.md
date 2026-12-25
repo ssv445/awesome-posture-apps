@@ -41,5 +41,6 @@ This page lists what each app on [the list](README.md) says it checks or notices
 | [LookAway](https://lookaway.com/) | None: a timer | 0 (a timer) | Eye breaks, "blink reminders" and "posture reminders", at a frequency you set | [Maker's site](https://lookaway.com/docs/setting-up), 8 Nov 2026 |
 | [Stretchly](https://github.com/hovancik/stretchly) | None: a timer | 0 (a timer) | Breaks on a schedule; no posture check named | [Maker's page](https://github.com/hovancik/stretchly), 21 Nov 2026 |
 | [Time Out](https://www.dejal.com/timeout/) | None: a timer | 0 (a timer) | Breaks "to step away from your Mac, stretch, rest your eyes, or simply take a breath"; no posture check named | [Maker's site](https://www.dejal.com/timeout/), 8 Nov 2026 |
+| [UpWise Microbreak Timer](https://upwiseposture.com/tools/microbreak-timer.html) | None: a timer | 0 (a timer) | 20, 30, or 40 minute break timer with optional chime, desktop notification and a rotating 60-second desk reset drill; no posture check named | [Maker's site](https://upwiseposture.com/tools/microbreak-timer.html), 23 Dec 2026 |
 
 Know a fact that changed? See [CONTRIBUTING.md](CONTRIBUTING.md).
